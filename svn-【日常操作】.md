@@ -1,3 +1,32 @@
+## svn  常见操作
+```
+关闭服务： pkill -9 svnserver   
+重新启动服务: svnserver -d -r /root/svn_test/
+```
+## 创建SVN文件仓库
+> ```
+> svnadmin create /root/svn_test/myProject
+> ```
+> ### 修改文件仓库访问权限
+> ```
+> chmod 700  /root/svn_test/myProject
+> ```
+打开 `/root/svn_test/myProject/conf/svnserve.conf`更改：
+
+```
+password-db = /root/svn_test/passwd 
+authz-db = /root/svn_test/authz
+realm = myProject
+```
+### 增加用户:(键值对的形式)
+```
+vi  /root/svn_test/passwd 
+```
+### 给用户设置权限:(用户名=rw【r（读）w（写）权限】)
+```
+vi  /root/svn_test/authz 
+```
+## 常见错误 
 ### 【场景一】
 ```
 如果报错信息中有 locked by xxx  找到报错信息中的文件夹或者文件名称 右键 -> 选择 TortoiseSVN -> 点击 getLock(获取锁定)-> 点击偷取此锁定
