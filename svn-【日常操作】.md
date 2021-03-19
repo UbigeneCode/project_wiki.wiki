@@ -22,7 +22,7 @@ realm = myProject
 ```
 vi  /root/svn_test/passwd 
 ```
-### 给用户设置权限:(用户名=rw【r（读）w（写）权限】)
+### 给用户设置权限:(用户名=rw【r：（读）w：（写）权限】)
 ```
 vi  /root/svn_test/authz 
 ```
