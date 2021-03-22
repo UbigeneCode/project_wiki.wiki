@@ -10,4 +10,4 @@
 ```
 输入 screen -r openerp 查看openerp 运行情况
 ```
-### 创建一个公司就只需要在openerp 页面重新创建一个数据库就可以了
+### 创建一个公司就只需要在openerp Manage database  页面重新创建一个数据库就可以了
