@@ -1,6 +1,6 @@
 ## svn  常见操作
 ```
-关闭服务： pkill -9 svnserver   
+关闭服务： pkill -9 svnserve 
 重新启动服务: svnserve -d -r /root/svn_test/
 ```
 ## 创建SVN文件仓库
